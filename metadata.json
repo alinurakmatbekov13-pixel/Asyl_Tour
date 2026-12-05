@@ -1,0 +1,6 @@
+{
+  "name": "Асыл Тур — Туры по Кыргызстану и миру (Бишкек)",
+  "description": "Туристическая компания «Асыл Тур» в Бишкеке: туры по Кыргызстану, Иссык-Куль, Сон-Куль, Reels из Instagram, авиабилеты, трансферы и мультиязычный ИИ-консультант.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
